@@ -1,0 +1,11 @@
+dev:
+  clip:
+    image: registry.localhost:5000/beam-clip:latest
+    command: ["/workspace/bin/hotreload.sh"]
+    sync:
+      - ../:/workspace
+    environment:
+      PATH: ${PATH}:/workspace/bin
+      DEFAULT_NAMESPACE: ${OKTETO_NAMESPACE}
+      BUILD_COMMAND: "umount -l /tmp/test; go build -o /workspace/bin/clip /workspace/cmd/main.go"
+      BUILD_BINARY_PATH: "/workspace/bin/clip"

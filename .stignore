@@ -1,0 +1,25 @@
+.git
+_.exe
+_.exe~
+_.dll
+_.so
+\*.dylib
+
+# vendor folders
+
+vendor
+
+# Test binary, built with go test -c
+
+\*.test
+
+# Output of the go coverage tool, specifically when used with LiteIDE
+
+\*.out
+
+# dlv binary
+
+\_\_debug_bin
+testfs/\*
+test.clip
+test
